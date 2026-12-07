@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "downloadUrl": "https://github.com/kunanggg22/idlix-releases/releases/download/v0.1.5/idlix-v6.apk",
-  "sha256": "9f67027f17974367dfdcb641ed9287fa18524df0ca465e4235d770f5fcc02207",
-  "notes": "cek OTA"
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "downloadUrl": "https://github.com/kunanggg22/idlix-releases/releases/download/v0.1.6/idlix-v7.apk",
+  "sha256": "642d24b9fc34d0560802dc503dcecdaf495713ecb5e4ec8cea05e6f3a25925e2",
+  "notes": "bersih-bersih: cleartext HTTP dimatikan, kode mati dibuang"
 }
