@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4",
-  "downloadUrl": "https://github.com/kunanggg22/idlix-releases/releases/download/v0.1.4/idlix-v5.apk",
-  "sha256": "f947369105bf891d8a9fc1ff51d0473b850c52abd7aae6cf804b735c5c6696d2",
-  "notes": "OTA: app cek idlix-releases/version.json pas dibuka, unduh APK-nya, verifikasi sha256, lalu buka installer"
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "downloadUrl": "https://github.com/kunanggg22/idlix-releases/releases/download/v0.1.5/idlix-v6.apk",
+  "sha256": "9f67027f17974367dfdcb641ed9287fa18524df0ca465e4235d770f5fcc02207",
+  "notes": "cek OTA"
 }
